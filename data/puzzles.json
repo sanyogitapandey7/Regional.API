@@ -6048,5 +6048,15 @@
       "regionId": 3,
       "city": "HAMBURG"
     }
+  ],
+  "2026-11-29": [
+    {
+      "regionId": 2,
+      "city": "YEREVAN"
+    },
+    {
+      "regionId": 1,
+      "city": "GUAYAQUIL"
+    }
   ]
 }
