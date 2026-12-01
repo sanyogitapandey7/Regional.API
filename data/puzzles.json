@@ -6068,5 +6068,15 @@
       "regionId": 3,
       "city": "PORTO"
     }
+  ],
+  "2026-12-01": [
+    {
+      "regionId": 3,
+      "city": "BARCELONA"
+    },
+    {
+      "regionId": 2,
+      "city": "DNIPRO"
+    }
   ]
 }
