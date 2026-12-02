@@ -6078,5 +6078,15 @@
       "regionId": 2,
       "city": "DNIPRO"
     }
+  ],
+  "2026-12-02": [
+    {
+      "regionId": 4,
+      "city": "TASIKMALAYA"
+    },
+    {
+      "regionId": 1,
+      "city": "CUCUTA"
+    }
   ]
 }
