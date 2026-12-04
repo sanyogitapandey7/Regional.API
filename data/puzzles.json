@@ -6088,5 +6088,15 @@
       "regionId": 1,
       "city": "CUCUTA"
     }
+  ],
+  "2026-12-04": [
+    {
+      "regionId": 5,
+      "city": "LUSAKA"
+    },
+    {
+      "regionId": 2,
+      "city": "BANGHAZI"
+    }
   ]
 }
