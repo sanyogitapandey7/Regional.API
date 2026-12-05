@@ -6098,5 +6098,15 @@
       "regionId": 2,
       "city": "BANGHAZI"
     }
+  ],
+  "2026-12-05": [
+    {
+      "regionId": 1,
+      "city": "PUEBLA"
+    },
+    {
+      "regionId": 2,
+      "city": "TRIPOLI"
+    }
   ]
 }
