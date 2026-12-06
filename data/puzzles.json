@@ -6108,5 +6108,15 @@
       "regionId": 2,
       "city": "TRIPOLI"
     }
+  ],
+  "2026-12-06": [
+    {
+      "regionId": 5,
+      "city": "NIAMEY"
+    },
+    {
+      "regionId": 4,
+      "city": "LIUPANSHUI"
+    }
   ]
 }
