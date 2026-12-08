@@ -6128,5 +6128,15 @@
       "regionId": 5,
       "city": "SOSHANGUVE"
     }
+  ],
+  "2026-12-08": [
+    {
+      "regionId": 2,
+      "city": "WARSAW"
+    },
+    {
+      "regionId": 1,
+      "city": "MONTEVIDEO"
+    }
   ]
 }
