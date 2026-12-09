@@ -6138,5 +6138,15 @@
       "regionId": 1,
       "city": "MONTEVIDEO"
     }
+  ],
+  "2026-12-09": [
+    {
+      "regionId": 5,
+      "city": "NIAMEY"
+    },
+    {
+      "regionId": 4,
+      "city": "DONGGUAN"
+    }
   ]
 }
