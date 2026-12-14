@@ -6188,5 +6188,15 @@
       "regionId": 4,
       "city": "WARANGAL"
     }
+  ],
+  "2026-12-14": [
+    {
+      "regionId": 1,
+      "city": "ROSARIO"
+    },
+    {
+      "regionId": 3,
+      "city": "ROTTERDAM"
+    }
   ]
 }
