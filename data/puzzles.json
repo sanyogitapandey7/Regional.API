@@ -6218,5 +6218,15 @@
       "regionId": 3,
       "city": "LONDON"
     }
+  ],
+  "2026-12-17": [
+    {
+      "regionId": 1,
+      "city": "CHIHUAHUA"
+    },
+    {
+      "regionId": 2,
+      "city": "SOFIA"
+    }
   ]
 }
