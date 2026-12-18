@@ -6228,5 +6228,15 @@
       "regionId": 2,
       "city": "SOFIA"
     }
+  ],
+  "2026-12-18": [
+    {
+      "regionId": 3,
+      "city": "BRUSSELS"
+    },
+    {
+      "regionId": 4,
+      "city": "XINING"
+    }
   ]
 }
