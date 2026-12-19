@@ -6238,5 +6238,15 @@
       "regionId": 4,
       "city": "XINING"
     }
+  ],
+  "2026-12-19": [
+    {
+      "regionId": 4,
+      "city": "LESHAN"
+    },
+    {
+      "regionId": 3,
+      "city": "MANCHESTER"
+    }
   ]
 }
