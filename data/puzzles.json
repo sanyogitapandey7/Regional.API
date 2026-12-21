@@ -6258,5 +6258,15 @@
       "regionId": 1,
       "city": "QUITO"
     }
+  ],
+  "2026-12-21": [
+    {
+      "regionId": 3,
+      "city": "PALERMO"
+    },
+    {
+      "regionId": 1,
+      "city": "RIBEIRAOPRETO"
+    }
   ]
 }
