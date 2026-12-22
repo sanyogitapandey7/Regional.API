@@ -6268,5 +6268,15 @@
       "regionId": 1,
       "city": "RIBEIRAOPRETO"
     }
+  ],
+  "2026-12-22": [
+    {
+      "regionId": 1,
+      "city": "PUEBLA"
+    },
+    {
+      "regionId": 3,
+      "city": "COLOGNE"
+    }
   ]
 }
