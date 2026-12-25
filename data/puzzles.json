@@ -6298,5 +6298,15 @@
       "regionId": 2,
       "city": "KRAKOW"
     }
+  ],
+  "2026-12-25": [
+    {
+      "regionId": 3,
+      "city": "HELSINKI"
+    },
+    {
+      "regionId": 2,
+      "city": "MEDINA"
+    }
   ]
 }
