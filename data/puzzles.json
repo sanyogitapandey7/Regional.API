@@ -6358,5 +6358,15 @@
       "regionId": 5,
       "city": "LIBREVILLE"
     }
+  ],
+  "2026-12-31": [
+    {
+      "regionId": 3,
+      "city": "ROME"
+    },
+    {
+      "regionId": 1,
+      "city": "MANAGUA"
+    }
   ]
 }
