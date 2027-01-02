@@ -6378,5 +6378,15 @@
       "regionId": 1,
       "city": "JOINVILLE"
     }
+  ],
+  "2027-01-02": [
+    {
+      "regionId": 2,
+      "city": "GEBZE"
+    },
+    {
+      "regionId": 4,
+      "city": "GUIGANG"
+    }
   ]
 }
